@@ -1,0 +1,40 @@
+.content {
+    text-align: center;
+    padding: 40px;
+}
+
+    .content h2 {
+        color: #6A0DAD;
+        margin-bottom: 10px;
+    }
+
+    .content p {
+        font-size: 18px;
+        max-width: 800px;
+        margin: 0 auto 30px;
+    }
+
+.places {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.place {
+    width: 300px;
+}
+
+    .place img {
+        width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.2);
+    }
+
+footer {
+    background-color: #6A0DAD;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
